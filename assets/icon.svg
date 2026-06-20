@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- App tile -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#4F46E5"/>
+
+  <!-- Keycap depth (3D side) -->
+  <rect x="64" y="80" width="128" height="120" rx="22" fill="#312E81"/>
+  <!-- Keycap top face -->
+  <rect x="64" y="58" width="128" height="120" rx="22" fill="#FFFFFF"/>
+
+  <!-- Swap arrows: switching profiles -->
+  <!-- Top arrow pointing right -->
+  <polygon points="86,92 150,92 150,82 176,99 150,116 150,106 86,106" fill="#4F46E5"/>
+  <!-- Bottom arrow pointing left -->
+  <polygon points="170,130 106,130 106,120 80,137 106,154 106,144 170,144" fill="#4F46E5"/>
+</svg>

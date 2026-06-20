@@ -1,0 +1,6 @@
+# Normalise line endings; let Git handle text automatically.
+* text=auto
+
+# Binary assets must never be line-ending converted.
+*.ico binary
+*.png binary
